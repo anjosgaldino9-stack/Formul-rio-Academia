@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulário Academia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <form class="form-academia">
+        <h2>Matrícula Academia</h2>
+        <p>Preencha seus dados para iniciar seu treino</p>
+
+        <div class="grupo">
+            <label>Nome completo</label>
+            <input type="text" placeholder="Digite seu nome" required>
+        </div>
+
+        <div class="grupo">
+            <label>Email</label>
+            <input type="email" placeholder="Digite seu email" required>
+        </div>
+
+        <div class="grupo">
+            <label>Telefone</label>
+            <input type="tel" placeholder="(11) 99999-9999" required>
+        </div>
+
+        <div class="linha">
+            <div class="grupo">
+                <label>Idade</label>
+                <input type="number" min="12" placeholder="Ex: 25">
+            </div>
+
+            <div class="grupo">
+                <label>Gênero</label>
+                <select>
+                    <option>Selecione</option>
+                    <option>Masculino</option>
+                    <option>Feminino</option>
+                    <option>Outro</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="grupo">
+            <label>Plano desejado</label>
+            <select>
+                <option>Mensal</option>
+                <option>Trimestral</option>
+                <option>Semestral</option>
+                <option>Anual</option>
+            </select>
+        </div>
+
+       
+        <div class="pagamento">
+            <label>Método de pagamento</label>
+            <div class="opcoes-pagamento">
+                <div>
+                    <input type="radio" name="pagamento" value="cartao" checked> Cartão de Crédito
+                    
+                </div>
+                <div>
+                    <input type="radio" name="pagamento" value="boleto"> Boleto Bancário
+                </div>
+                <div>
+                    <input type="radio" name="pagamento" value="pix"> PIX
+                </div>
+            </div>
+
+            <br></div>
+
+            <label>Experiência com atividades físicas</label>
+            <select>
+                <option>Selecione</option>
+                <option>Iniciante</option>
+                <option>Intermediário</option>
+                <option>Avançado</option>
+            </select>
+<br></br>
+        <div class="grupo">
+            <label>Objetivo</label>
+            <textarea placeholder="Ex: emagrecimento, ganho de massa..."></textarea>
+        </div>
+
+        <button type="submit">Finalizar Matrícula</button>
+    </form>
+</div>
+
+</body>
+</html>
